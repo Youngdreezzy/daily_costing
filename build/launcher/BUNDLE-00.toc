@@ -1,0 +1,3 @@
+([('launcher',
+   '/Users/dreezzy/Desktop/hotel_costing/dist/launcher',
+   'EXECUTABLE')],)

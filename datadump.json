@@ -1,0 +1,3868 @@
+[
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$EUsUmNAaGjx7g9pBkVWzdh$NeOqw5/zcURDgXgl9i4etBibMIYjTkpRDLn1BkkoQj8=",
+    "last_login": "2026-06-02T12:09:24.866Z",
+    "is_superuser": true,
+    "username": "dreezzy",
+    "first_name": "",
+    "last_name": "",
+    "email": "afsimon6@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-05-23T17:41:53.920Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$ly57z01Xsw6bXfb1cpzPxX$rb/CijhBsKO056dPcrWP+lfU7l78iEToF6tRXJy/kdc=",
+    "last_login": "2026-05-26T09:15:54.923Z",
+    "is_superuser": false,
+    "username": "Holla",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-05-26T09:15:54.323Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$600000$elkSbLDpXDCLflvyU5j8Op$o4/xpePYXlmlisWwRQSNk1ac0LCHA0QXpuqWDxkYyUs=",
+    "last_login": "2026-05-26T11:56:22.705Z",
+    "is_superuser": false,
+    "username": "ola",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-05-26T11:56:22.164Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "0ysyk76xaamlp64p9xrtzcqskg890648",
+  "fields": {
+    "session_data": ".eJxVjEEOgyAUBe_CuiEIH5Auu_cM5gHfYttoIrpqevdq4qLdzsx7b9FjW0u_VV76MYuraMTll0WkJ0-HyA9M91mmeVqXMcojkaetspszv25n-3dQUMu-RgTB5Gg0mdQMDE_Bk7ZDRgsOcByVCYp84Gh3rKCCba1zGDKT9uLzBf2KOC8:1wRsS7:sTfSHKb4Sg3n48oWJirHRoMGCXc7YW1F4f66tfTFXF4",
+    "expire_date": "2026-06-09T14:08:15.075Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "di6fx22bmbb7tzcd40vgw8htm5apdbu0",
+  "fields": {
+    "session_data": ".eJxVjEEOgyAUBe_CuiEIH5Auu_cM5gHfYttoIrpqevdq4qLdzsx7b9FjW0u_VV76MYuraMTll0WkJ0-HyA9M91mmeVqXMcojkaetspszv25n-3dQUMu-RgTB5Gg0mdQMDE_Bk7ZDRgsOcByVCYp84Gh3rKCCba1zGDKT9uLzBf2KOC8:1wUNvw:UCnWIIwrwdHrYRXJxfz8sKkfuIHsZd-zpX_rDlIbq6g",
+    "expire_date": "2026-06-16T12:09:24.880Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "usc5ips9ydlxkzip7m10ghes8rmuibyb",
+  "fields": {
+    "session_data": ".eJxVjEEOgyAUBe_CuiEIH5Auu_cM5gHfYttoIrpqevdq4qLdzsx7b9FjW0u_VV76MYuraMTll0WkJ0-HyA9M91mmeVqXMcojkaetspszv25n-3dQUMu-RgTB5Gg0mdQMDE_Bk7ZDRgsOcByVCYp84Gh3rKCCba1zGDKT9uLzBf2KOC8:1wQqMU:I7WRN2SXxVbvl0vrIrUI6dL7alOGEfE_z0D5g5d-M00",
+    "expire_date": "2026-06-06T17:42:10.214Z"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 7,
+  "fields": {
+    "name": "Assorted GoatMeat",
+    "sales_price": "8000.00",
+    "rate": "2778.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 8,
+  "fields": {
+    "name": "Assorted Meat",
+    "sales_price": "8000.00",
+    "rate": "3000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 9,
+  "fields": {
+    "name": "Basmatic Rice",
+    "sales_price": "4000.00",
+    "rate": "834.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 10,
+  "fields": {
+    "name": "Beans",
+    "sales_price": "0.00",
+    "rate": "425.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 11,
+  "fields": {
+    "name": "Beef",
+    "sales_price": "6000.00",
+    "rate": "2223.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 12,
+  "fields": {
+    "name": "Bread",
+    "sales_price": "2000.00",
+    "rate": "300.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 13,
+  "fields": {
+    "name": "Cat Fish",
+    "sales_price": "17000.00",
+    "rate": "5507.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 14,
+  "fields": {
+    "name": "Chicken",
+    "sales_price": "6000.00",
+    "rate": "1878.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 15,
+  "fields": {
+    "name": "Chips",
+    "sales_price": "3000.00",
+    "rate": "1057.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 16,
+  "fields": {
+    "name": "Croaker",
+    "sales_price": "7000.00",
+    "rate": "2178.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 17,
+  "fields": {
+    "name": "Custard",
+    "sales_price": "2000.00",
+    "rate": "300.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 18,
+  "fields": {
+    "name": "Efo Sauce",
+    "sales_price": "2000.00",
+    "rate": "250.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 19,
+  "fields": {
+    "name": "Eggs",
+    "sales_price": "2000.00",
+    "rate": "326.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 20,
+  "fields": {
+    "name": "Egusi",
+    "sales_price": "2000.00",
+    "rate": "500.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 21,
+  "fields": {
+    "name": "Excess",
+    "sales_price": "2000.00",
+    "rate": "0.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 22,
+  "fields": {
+    "name": "Fried Rice",
+    "sales_price": "0.00",
+    "rate": "0.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 23,
+  "fields": {
+    "name": "Garri",
+    "sales_price": "1500.00",
+    "rate": "100.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 24,
+  "fields": {
+    "name": "Goat Head",
+    "sales_price": "10000.00",
+    "rate": "1000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 25,
+  "fields": {
+    "name": "Goatmeat",
+    "sales_price": "7000.00",
+    "rate": "2858.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 26,
+  "fields": {
+    "name": "Jollof Rice",
+    "sales_price": "0.00",
+    "rate": "0.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 27,
+  "fields": {
+    "name": "Noodles",
+    "sales_price": "3000.00",
+    "rate": "358.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 28,
+  "fields": {
+    "name": "Ofada",
+    "sales_price": "0.00",
+    "rate": "1000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 29,
+  "fields": {
+    "name": "Ogbono",
+    "sales_price": "2000.00",
+    "rate": "500.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 30,
+  "fields": {
+    "name": "Okro",
+    "sales_price": "2000.00",
+    "rate": "0.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 31,
+  "fields": {
+    "name": "Palm Oil",
+    "sales_price": "0.00",
+    "rate": "0.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 32,
+  "fields": {
+    "name": "Peppersoup Yam",
+    "sales_price": "0.00",
+    "rate": "0.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 33,
+  "fields": {
+    "name": "Poundo",
+    "sales_price": "2000.00",
+    "rate": "571.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 34,
+  "fields": {
+    "name": "Prawns",
+    "sales_price": "6000.00",
+    "rate": "0.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 35,
+  "fields": {
+    "name": "Raw Rice",
+    "sales_price": "2000.00",
+    "rate": "232.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 36,
+  "fields": {
+    "name": "Rodo",
+    "sales_price": "0.00",
+    "rate": "2000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 37,
+  "fields": {
+    "name": "Semo",
+    "sales_price": "2000.00",
+    "rate": "239.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 38,
+  "fields": {
+    "name": "Snail",
+    "sales_price": "12000.00",
+    "rate": "7000.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 39,
+  "fields": {
+    "name": "Spag",
+    "sales_price": "2500.00",
+    "rate": "325.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 40,
+  "fields": {
+    "name": "Stew",
+    "sales_price": "0.00",
+    "rate": "200.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 41,
+  "fields": {
+    "name": "Takeaway",
+    "sales_price": "500.00",
+    "rate": "242.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 42,
+  "fields": {
+    "name": "Titus Fish",
+    "sales_price": "5000.00",
+    "rate": "2308.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 43,
+  "fields": {
+    "name": "Tomatoes",
+    "sales_price": "0.00",
+    "rate": "2143.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 44,
+  "fields": {
+    "name": "Turkey",
+    "sales_price": "7000.00",
+    "rate": "2858.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 45,
+  "fields": {
+    "name": "Vegetable Oil",
+    "sales_price": "0.00",
+    "rate": "2360.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 46,
+  "fields": {
+    "name": "Wheat",
+    "sales_price": "1500.00",
+    "rate": "250.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 47,
+  "fields": {
+    "name": "White Rice",
+    "sales_price": "0.00",
+    "rate": "0.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 48,
+  "fields": {
+    "name": "Whole Croaker",
+    "sales_price": "15000.00",
+    "rate": "4355.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 49,
+  "fields": {
+    "name": "Yam Chips",
+    "sales_price": "3000.00",
+    "rate": "1500.00",
+    "is_active": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": 50,
+  "fields": {
+    "name": "Yam Flour",
+    "sales_price": "2000.00",
+    "rate": "250.00",
+    "is_active": true
+  }
+},
+{
+  "model": "costing.outlet",
+  "pk": 1,
+  "fields": {
+    "name": "Hotel"
+  }
+},
+{
+  "model": "costing.outlet",
+  "pk": 2,
+  "fields": {
+    "name": "Lounge"
+  }
+},
+{
+  "model": "costing.outlet",
+  "pk": 3,
+  "fields": {
+    "name": "Grill"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 82,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 7,
+    "opening_stock": 34,
+    "requisition": 3,
+    "complimentary": 3,
+    "complimentary_bfast": 2,
+    "closing_stock": 5,
+    "created_at": "2026-06-02T12:12:04.608Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 83,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 8,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.617Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 84,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 9,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.620Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 85,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 10,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.628Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 86,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 11,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.630Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 87,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 12,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.631Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 88,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 13,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.633Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 89,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 14,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.635Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 90,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 15,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.637Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 91,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 16,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.639Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 92,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 17,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.640Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 93,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 18,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.642Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 94,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 19,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.645Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 95,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 20,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.648Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 96,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 21,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.649Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 97,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 22,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.651Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 98,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 23,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.653Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 99,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 24,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.655Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 100,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 25,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.656Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 101,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 26,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.658Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 102,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 27,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.659Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 103,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 28,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.661Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 104,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 29,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.662Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 105,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 30,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.664Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 106,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 31,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.665Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 107,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 32,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.666Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 108,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 33,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.667Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 109,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 34,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.669Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 110,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 35,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.671Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 111,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 36,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.673Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 112,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 37,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.683Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 113,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 38,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.685Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 114,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 39,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.692Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 115,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 40,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.693Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 116,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 41,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.697Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 117,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 42,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.710Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 118,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 43,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.712Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 119,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 44,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.713Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 120,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 45,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.715Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 121,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 46,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.716Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 122,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 47,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.718Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 123,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 48,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.719Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 124,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 49,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.721Z"
+  }
+},
+{
+  "model": "costing.dailycosting",
+  "pk": 125,
+  "fields": {
+    "user": [
+      "dreezzy"
+    ],
+    "date": "2026-06-02",
+    "outlet": 1,
+    "product": 50,
+    "opening_stock": 0,
+    "requisition": 0,
+    "complimentary": 0,
+    "complimentary_bfast": 0,
+    "closing_stock": 0,
+    "created_at": "2026-06-02T12:12:04.722Z"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-05-23T17:42:19.510Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "outlet"
+    ],
+    "object_id": "1",
+    "object_repr": "Hotel",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-05-23T17:44:03.956Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "1",
+    "object_repr": "Basmatic Rice",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-05-23T17:44:30.063Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "2",
+    "object_repr": "Beef",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2026-05-23T17:44:46.532Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "outlet"
+    ],
+    "object_id": "2",
+    "object_repr": "Lounge",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2026-05-23T17:45:07.291Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "outlet"
+    ],
+    "object_id": "3",
+    "object_repr": "Grill",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2026-05-23T21:19:51.469Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "3",
+    "object_repr": "Eggs",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2026-05-23T22:13:35.842Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "4",
+    "object_repr": "Assorted GoatMeat",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2026-05-23T22:14:55.989Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "5",
+    "object_repr": "Bread",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 9,
+  "fields": {
+    "action_time": "2026-05-23T22:16:20.173Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "6",
+    "object_repr": "Chips",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 10,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.898Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "81",
+    "object_repr": "Lounge - Chips",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 11,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.911Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "80",
+    "object_repr": "Lounge - Bread",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 12,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.914Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "79",
+    "object_repr": "Lounge - Assorted GoatMeat",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 13,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.917Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "78",
+    "object_repr": "Lounge - Eggs",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 14,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.919Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "77",
+    "object_repr": "Lounge - Beef",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 15,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.925Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "76",
+    "object_repr": "Lounge - Basmatic Rice",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 16,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.927Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "69",
+    "object_repr": "Grill - Chips",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 17,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.929Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "68",
+    "object_repr": "Grill - Bread",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 18,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.931Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "67",
+    "object_repr": "Grill - Assorted GoatMeat",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 19,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.934Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "66",
+    "object_repr": "Grill - Eggs",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 20,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.936Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "65",
+    "object_repr": "Grill - Beef",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 21,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.938Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "64",
+    "object_repr": "Grill - Basmatic Rice",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 22,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.940Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "63",
+    "object_repr": "Hotel - Chips",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 23,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.943Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "62",
+    "object_repr": "Hotel - Bread",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 24,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.946Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "61",
+    "object_repr": "Hotel - Assorted GoatMeat",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 25,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.948Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "60",
+    "object_repr": "Hotel - Eggs",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 26,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.949Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "59",
+    "object_repr": "Hotel - Beef",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 27,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.951Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "58",
+    "object_repr": "Hotel - Basmatic Rice",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 28,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.954Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "57",
+    "object_repr": "Lounge - Chips",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 29,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.956Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "56",
+    "object_repr": "Lounge - Bread",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 30,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.958Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "55",
+    "object_repr": "Lounge - Assorted GoatMeat",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 31,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.960Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "54",
+    "object_repr": "Lounge - Eggs",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 32,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.963Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "53",
+    "object_repr": "Lounge - Beef",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 33,
+  "fields": {
+    "action_time": "2026-06-01T09:11:22.965Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "52",
+    "object_repr": "Lounge - Basmatic Rice",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 34,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.774Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "75",
+    "object_repr": "Lounge - Chips",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 35,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.776Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "74",
+    "object_repr": "Lounge - Bread",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 36,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.778Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "73",
+    "object_repr": "Lounge - Assorted GoatMeat",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 37,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.780Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "72",
+    "object_repr": "Lounge - Eggs",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 38,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.781Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "71",
+    "object_repr": "Lounge - Beef",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 39,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.783Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "70",
+    "object_repr": "Lounge - Basmatic Rice",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 40,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.786Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "51",
+    "object_repr": "Grill - Chips",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 41,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.788Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "50",
+    "object_repr": "Grill - Bread",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 42,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.789Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "49",
+    "object_repr": "Grill - Assorted GoatMeat",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 43,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.791Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "48",
+    "object_repr": "Grill - Eggs",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 44,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.793Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "47",
+    "object_repr": "Grill - Beef",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 45,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.794Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "46",
+    "object_repr": "Grill - Basmatic Rice",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 46,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.796Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "45",
+    "object_repr": "Lounge - Chips",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 47,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.797Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "44",
+    "object_repr": "Lounge - Bread",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 48,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.801Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "43",
+    "object_repr": "Lounge - Assorted GoatMeat",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 49,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.804Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "42",
+    "object_repr": "Lounge - Eggs",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 50,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.807Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "41",
+    "object_repr": "Lounge - Beef",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 51,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.809Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "40",
+    "object_repr": "Lounge - Basmatic Rice",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 52,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.810Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "39",
+    "object_repr": "Hotel - Chips",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 53,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.812Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "38",
+    "object_repr": "Hotel - Bread",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 54,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.813Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "37",
+    "object_repr": "Hotel - Assorted GoatMeat",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 55,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.815Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "36",
+    "object_repr": "Hotel - Eggs",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 56,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.818Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "35",
+    "object_repr": "Hotel - Beef",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 57,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.819Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "34",
+    "object_repr": "Hotel - Basmatic Rice",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 58,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.822Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "33",
+    "object_repr": "Grill - Chips",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 59,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.824Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "32",
+    "object_repr": "Grill - Bread",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 60,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.826Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "31",
+    "object_repr": "Grill - Assorted GoatMeat",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 61,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.827Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "30",
+    "object_repr": "Grill - Eggs",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 62,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.829Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "29",
+    "object_repr": "Grill - Beef",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 63,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.830Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "28",
+    "object_repr": "Grill - Basmatic Rice",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 64,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.833Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "27",
+    "object_repr": "Hotel - Chips",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 65,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.835Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "26",
+    "object_repr": "Hotel - Bread",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 66,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.837Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "25",
+    "object_repr": "Hotel - Assorted GoatMeat",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 67,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.839Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "24",
+    "object_repr": "Hotel - Eggs",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 68,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.840Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "23",
+    "object_repr": "Hotel - Beef",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 69,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.842Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "22",
+    "object_repr": "Hotel - Basmatic Rice",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 70,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.844Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "21",
+    "object_repr": "Lounge - Chips",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 71,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.846Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "20",
+    "object_repr": "Lounge - Bread",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 72,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.850Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "19",
+    "object_repr": "Lounge - Assorted GoatMeat",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 73,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.853Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "18",
+    "object_repr": "Lounge - Eggs",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 74,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.857Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "17",
+    "object_repr": "Lounge - Beef",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 75,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.860Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "16",
+    "object_repr": "Lounge - Basmatic Rice",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 76,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.862Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "15",
+    "object_repr": "Hotel - Chips",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 77,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.863Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "14",
+    "object_repr": "Hotel - Bread",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 78,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.866Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "13",
+    "object_repr": "Hotel - Assorted GoatMeat",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 79,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.868Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "12",
+    "object_repr": "Hotel - Eggs",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 80,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.870Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "11",
+    "object_repr": "Hotel - Beef",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 81,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.872Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "10",
+    "object_repr": "Hotel - Basmatic Rice",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 82,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.874Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "9",
+    "object_repr": "Lounge - Chips",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 83,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.876Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "8",
+    "object_repr": "Lounge - Bread",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 84,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.877Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "7",
+    "object_repr": "Lounge - Assorted GoatMeat",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 85,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.879Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "6",
+    "object_repr": "Lounge - Eggs",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 86,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.881Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "5",
+    "object_repr": "Lounge - Beef",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 87,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.884Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "4",
+    "object_repr": "Lounge - Basmatic Rice",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 88,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.886Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "3",
+    "object_repr": "Hotel - Eggs",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 89,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.888Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "2",
+    "object_repr": "Hotel - Beef",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 90,
+  "fields": {
+    "action_time": "2026-06-01T09:12:10.890Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "costing",
+      "dailycosting"
+    ],
+    "object_id": "1",
+    "object_repr": "Hotel - Basmatic Rice",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 91,
+  "fields": {
+    "action_time": "2026-06-01T09:12:40.037Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "6",
+    "object_repr": "Chips",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 92,
+  "fields": {
+    "action_time": "2026-06-01T09:12:40.038Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "5",
+    "object_repr": "Bread",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 93,
+  "fields": {
+    "action_time": "2026-06-01T09:12:40.040Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "4",
+    "object_repr": "Assorted GoatMeat",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 94,
+  "fields": {
+    "action_time": "2026-06-01T09:12:40.041Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "3",
+    "object_repr": "Eggs",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 95,
+  "fields": {
+    "action_time": "2026-06-01T09:12:40.043Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "2",
+    "object_repr": "Beef",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 96,
+  "fields": {
+    "action_time": "2026-06-01T09:12:40.044Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "1",
+    "object_repr": "Basmatic Rice",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 97,
+  "fields": {
+    "action_time": "2026-06-01T09:13:37.393Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "7",
+    "object_repr": "Assorted GoatMeat",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 98,
+  "fields": {
+    "action_time": "2026-06-01T09:14:17.516Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "8",
+    "object_repr": "Assorted Meat",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 99,
+  "fields": {
+    "action_time": "2026-06-01T09:15:56.360Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "9",
+    "object_repr": "Basmatic Rice",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 100,
+  "fields": {
+    "action_time": "2026-06-01T09:16:35.590Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "10",
+    "object_repr": "Beans",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 101,
+  "fields": {
+    "action_time": "2026-06-01T09:16:52.405Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "11",
+    "object_repr": "Beef",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 102,
+  "fields": {
+    "action_time": "2026-06-01T09:17:18.984Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "12",
+    "object_repr": "Bread",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 103,
+  "fields": {
+    "action_time": "2026-06-01T09:23:10.691Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "13",
+    "object_repr": "Cat Fish",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 104,
+  "fields": {
+    "action_time": "2026-06-01T09:25:41.153Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "14",
+    "object_repr": "Chicken",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 105,
+  "fields": {
+    "action_time": "2026-06-01T09:26:02.085Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "15",
+    "object_repr": "Chips",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 106,
+  "fields": {
+    "action_time": "2026-06-01T09:27:45.335Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "16",
+    "object_repr": "Croaker",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 107,
+  "fields": {
+    "action_time": "2026-06-01T09:28:21.871Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "17",
+    "object_repr": "Custard",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 108,
+  "fields": {
+    "action_time": "2026-06-01T09:29:54.150Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "18",
+    "object_repr": "Efo Sauce",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 109,
+  "fields": {
+    "action_time": "2026-06-01T09:30:16.705Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "19",
+    "object_repr": "Eggs",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 110,
+  "fields": {
+    "action_time": "2026-06-01T09:30:34.653Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "20",
+    "object_repr": "Egusi",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 111,
+  "fields": {
+    "action_time": "2026-06-01T09:31:16.917Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "21",
+    "object_repr": "Excess",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 112,
+  "fields": {
+    "action_time": "2026-06-01T09:31:45.633Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "22",
+    "object_repr": "Fried Rice",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 113,
+  "fields": {
+    "action_time": "2026-06-01T09:31:56.258Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "22",
+    "object_repr": "Fried Rice",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 114,
+  "fields": {
+    "action_time": "2026-06-01T09:32:59.593Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "23",
+    "object_repr": "Garri",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 115,
+  "fields": {
+    "action_time": "2026-06-01T09:33:33.553Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "24",
+    "object_repr": "Goat Head",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 116,
+  "fields": {
+    "action_time": "2026-06-01T09:34:09.460Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "25",
+    "object_repr": "Goatmeat",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 117,
+  "fields": {
+    "action_time": "2026-06-01T09:36:40.926Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "26",
+    "object_repr": "Jollof Rice",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 118,
+  "fields": {
+    "action_time": "2026-06-01T09:38:58.343Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "27",
+    "object_repr": "Noodles",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 119,
+  "fields": {
+    "action_time": "2026-06-01T09:40:01.876Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "28",
+    "object_repr": "Ofada",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 120,
+  "fields": {
+    "action_time": "2026-06-01T09:40:33.800Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "29",
+    "object_repr": "Ogbono",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 121,
+  "fields": {
+    "action_time": "2026-06-01T09:40:56.336Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "30",
+    "object_repr": "Okro",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 122,
+  "fields": {
+    "action_time": "2026-06-01T09:41:47.421Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "31",
+    "object_repr": "Palm Oil",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 123,
+  "fields": {
+    "action_time": "2026-06-01T09:42:51.427Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "32",
+    "object_repr": "Peppersoup Yam",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 124,
+  "fields": {
+    "action_time": "2026-06-01T09:43:42.067Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "33",
+    "object_repr": "Poundo",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 125,
+  "fields": {
+    "action_time": "2026-06-01T09:44:04.996Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "34",
+    "object_repr": "Prawns",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 126,
+  "fields": {
+    "action_time": "2026-06-01T09:45:23.316Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "35",
+    "object_repr": "Raw Rice",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 127,
+  "fields": {
+    "action_time": "2026-06-01T09:46:29.904Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "36",
+    "object_repr": "Rodo",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 128,
+  "fields": {
+    "action_time": "2026-06-01T09:47:14.969Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "37",
+    "object_repr": "Semo",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 129,
+  "fields": {
+    "action_time": "2026-06-01T09:48:14.143Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "38",
+    "object_repr": "Snail",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 130,
+  "fields": {
+    "action_time": "2026-06-01T09:49:04.953Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "39",
+    "object_repr": "Spag",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 131,
+  "fields": {
+    "action_time": "2026-06-01T09:49:30.753Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "40",
+    "object_repr": "Stew",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 132,
+  "fields": {
+    "action_time": "2026-06-01T09:50:53.989Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "41",
+    "object_repr": "Takeaway",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 133,
+  "fields": {
+    "action_time": "2026-06-01T09:51:45.386Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "42",
+    "object_repr": "Titus Fish",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 134,
+  "fields": {
+    "action_time": "2026-06-01T09:52:12.334Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "43",
+    "object_repr": "Tomatoes",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 135,
+  "fields": {
+    "action_time": "2026-06-01T09:53:06.567Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "44",
+    "object_repr": "Turkey",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 136,
+  "fields": {
+    "action_time": "2026-06-01T09:55:11.171Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "45",
+    "object_repr": "Vegetable Oil",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 137,
+  "fields": {
+    "action_time": "2026-06-01T09:56:18.641Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "46",
+    "object_repr": "Wheat",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 138,
+  "fields": {
+    "action_time": "2026-06-01T09:56:56.151Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "47",
+    "object_repr": "White Rice",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 139,
+  "fields": {
+    "action_time": "2026-06-01T09:58:05.396Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "48",
+    "object_repr": "Whole Croaker",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 140,
+  "fields": {
+    "action_time": "2026-06-01T09:58:45.507Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "49",
+    "object_repr": "Yam Chips",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 141,
+  "fields": {
+    "action_time": "2026-06-01T09:59:13.919Z",
+    "user": [
+      "dreezzy"
+    ],
+    "content_type": [
+      "products",
+      "product"
+    ],
+    "object_id": "50",
+    "object_repr": "Yam Flour",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+}
+]
