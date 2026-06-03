@@ -1,0 +1,38 @@
+name: Build Windows EXE
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+
+    steps:
+    - uses: actions/checkout@v3
+
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.9'
+
+    - name: Install dependencies
+      run: pip install -r requirements.txt pyinstaller waitress
+
+    - name: Build EXE
+      run: |
+        pyinstaller --onefile --noconsole `
+          --add-data "core;core" `
+          --add-data "accounts;accounts" `
+          --add-data "costing;costing" `
+          --add-data "products;products" `
+          --add-data "templates;templates" `
+          --add-data "core/staticfiles:staticfiles" `
+          --add-data "db.sqlite3;." `
+          launcher.py
+
+    - name: Upload EXE
+      uses: actions/upload-artifact@v3
+      with:
+        name: HotelCosting-Windows
+        path: dist/launcher.exe
